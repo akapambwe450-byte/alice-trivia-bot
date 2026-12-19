@@ -1,0 +1,17 @@
+{
+  "name": "alice-trivia-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@jsr/alice-and-bot__core": "^1.0.116",
+    "express": "^5.3.0"
+  }
+}

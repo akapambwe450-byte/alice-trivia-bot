@@ -1,0 +1,6 @@
+node_modules/
+bot-keys.json
+human-keys.json
+conversation.json
+scores.json
+.env
