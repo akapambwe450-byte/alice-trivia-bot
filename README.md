@@ -50,3 +50,14 @@ A Node.js trivia bot that generates unlimited questions on ANY topic using a loc
 
 \*(Add your 60-second video link here)\*
 
+## Live Web Demo
+Try it in your browser (free Render tier may take ~30s to wake up):
+https://alice-trivia-bot-demo.onrender.com
+
+## 60-Second Video Demo
+Watch the local AI bot in action:
+https://youtu.be/YOUR_VIDEO_ID
+
+## GitHub Repository
+https://github.com/akapambwe450-byte/alice-trivia-bot
+
